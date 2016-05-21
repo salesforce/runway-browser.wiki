@@ -7,5 +7,6 @@
 **Ideas**
  - [Compiling](Compiling)
  - [Embedding](Embedding)
+ - [Modules](Modules)
  - [Registry](Registry)
  - [Tours](Tours)
