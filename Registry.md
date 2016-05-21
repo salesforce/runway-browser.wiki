@@ -37,6 +37,8 @@ The README badge has the advantage that if the registry information were somehow
 
     https://registry.runway.systems/badge.svg?repo=github.com/salesforce/runway-model-toomanybananas&branch=master
 
+One issue is what if someone browses a stale Git commit which points the registry to a stale ref?
+
 Do we need a way to force a refresh?
 
 ### Identifying a Runway model package
