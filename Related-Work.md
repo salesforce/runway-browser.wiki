@@ -7,6 +7,12 @@ This is a dumping ground for potentially related projects. They're sorted alphab
 
 <https://deadlockempire.github.io/>
 
+### DIVINE
+
+Language agnostic model checker that support C/C++ etc: https://divine.fi.muni.cz/
+
+(@ellitron had some thoughts on this one)
+
 ### Elm
 
 ### IronFleet
@@ -42,6 +48,10 @@ Modeling related - state space visualization of B & TLA+ models, but also links 
 
 [PSync: A Partially Synchronous Language for Fault-Tolerant Distributed Algorithms](http://www.di.ens.fr/~cezarad/popl16.pdf)
 
+### QuickCheck
+
+Property-based randomized testing.
+
 ### RaftScope
 
 ### Rules-Based Programming (RAMCloud)
@@ -62,5 +72,16 @@ Modeling related - state space visualization of B & TLA+ models, but also links 
 by IVAN BESCHASTNIKH, PATTY WANG, YURIY BRUN, MICHAEL D. ERNST
 
 "ShiViz is a new distributed system debugging visualization tool"
+
+### SimGrid
+
+A distributed systems simulator that also includes support for model checking:
+http://simgrid.gforge.inria.fr/
+
+(@ellitron had some thoughts on this one)
+
+### SPIN/Promela
+
+"Spin+Promela can actually spit out a network message timeline diagram on invariant violations (if you use the channel abstractions)" -@rstutsman
 
 ### TLA+
