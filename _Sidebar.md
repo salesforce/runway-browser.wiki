@@ -10,3 +10,7 @@
  - [Modules](Modules)
  - [Registry](Registry)
  - [Tours](Tours)
+
+---
+
+[Recent Changes](https://github.com/salesforce/runway-browser/wiki/_history)
