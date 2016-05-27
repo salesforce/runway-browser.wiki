@@ -5,6 +5,10 @@ This is a dumping ground for potentially related projects. They're sorted alphab
 
 ### Alloy
 
+### B method
+
+https://en.wikipedia.org/wiki/B-Method
+
 ### The Deadlock Empire
 
 <https://deadlockempire.github.io/>
