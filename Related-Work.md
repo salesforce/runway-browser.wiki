@@ -92,4 +92,11 @@ http://simgrid.gforge.inria.fr/
 
 "Spin+Promela can actually spit out a network message timeline diagram on invariant violations (if you use the channel abstractions)" -@rstutsman
 
+### Tempo
+http://www.veromodo.com 
+
 ### TLA+
+
+### UPPAAL
+
+http://www.uppaal.org
