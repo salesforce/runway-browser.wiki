@@ -37,6 +37,10 @@ Uses Z3 under the hood.
 
 [MODIST: Transparent Model Checking of Unmodified Distributed Systems](http://people.csail.mit.edu/fanl/papers/modist-nsdi09.pdf)
 
+### Molly (Lineage Driven Fault Injection)
+
+http://people.eecs.berkeley.edu/~palvaro/molly.pdf
+
 ### Murphi
 
 ### P# &nbsp;
