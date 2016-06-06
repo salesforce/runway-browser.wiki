@@ -5,6 +5,8 @@ This is a dumping ground for potentially related projects. They're sorted alphab
 
 ### Alloy
 
+http://alloy.mit.edu/alloy/
+
 ### B method
 
 https://en.wikipedia.org/wiki/B-Method
@@ -24,6 +26,8 @@ Language agnostic model checker that support C/C++ etc: https://divine.fi.muni.c
 ### Elm
 
 ### IronFleet
+
+https://github.com/Microsoft/Ironclad/
 
 ### Ivy
 
@@ -78,6 +82,8 @@ Property-based randomized testing.
 
 ### Secret Lives of Data
 
+http://thesecretlivesofdata.com/
+
 ### ShiViz
 
 [Debugging Distributed Systems](https://pdfs.semanticscholar.org/9d6e/41e9f1552df245d4b4441fbcbb925a6ca653.pdf)
@@ -96,10 +102,14 @@ http://simgrid.gforge.inria.fr/
 
 "Spin+Promela can actually spit out a network message timeline diagram on invariant violations (if you use the channel abstractions)" -@rstutsman
 
+http://spinroot.com/spin/whatispin.html
+
 ### Tempo
 http://www.veromodo.com 
 
 ### TLA+
+
+http://research.microsoft.com/en-us/um/people/lamport/tla/tla.html
 
 ### UPPAAL
 
