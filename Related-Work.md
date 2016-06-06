@@ -35,7 +35,7 @@ https://github.com/Microsoft/Ironclad/
 
 [Paper from PLDI 2016](http://www.cs.tau.ac.il/~odedp/pldi16-paper228.pdf)
 
-Uses Z3 under the hood.
+Uses Z3 under the hood. ( https://github.com/Z3Prover/z3)
 
 ### MoDist
 
