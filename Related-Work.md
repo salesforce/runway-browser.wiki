@@ -53,6 +53,10 @@ http://people.eecs.berkeley.edu/~palvaro/molly.pdf
 
 Deligiannis et al. 2016
 
+### PeerSim?
+
+cmeik was tweeting about it
+
 ### ProB
 
 Modeling related - state space visualization of B & TLA+ models, but also links to an animator/model checker for those languages (and CSP-M too).
